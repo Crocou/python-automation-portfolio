@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# 데모 생성물 (스크립트로 재생성 가능)
+**/sales_raw/
+**/월간리포트.xlsx
+**/매출리포트.xlsx
+**/고객명단_raw.csv
+**/고객명단_clean.csv
+
+# OS
+desktop.ini
+.DS_Store
+Thumbs.db
